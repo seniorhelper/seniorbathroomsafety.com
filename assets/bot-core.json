@@ -1,62 +1,928 @@
 {
-  "version": "1.0",
-  "updated": "2026-11-30",
-  "intents": [
-    {"id": "greeting", "patterns": ["hi", "hello there", "good morning", "good afternoon", "good evening"], "answer": "Hi there! I can help with questions about walk-in tubs, roll-in showers, quotes and installation. What's on your mind?", "followups": ["How do quotes work?", "Walk-in tub or shower?", "Does Medicare help?", "Talk to a person"]},
-    {"id": "thanks", "patterns": ["thanks", "thanks a lot", "appreciate it", "that helps", "great thanks"], "answer": "You're very welcome. If anything else comes up, I'm right here, or you can call {phone}.", "followups": ["How do quotes work?", "Request a call back"]},
-    {"id": "goodbye", "patterns": ["bye", "goodbye", "see you", "that is all", "no more questions", "done"], "answer": "Take care! When you're ready, a real person is at {phone}.", "followups": []},
-    {"id": "joke", "patterns": ["joke", "tell me a joke", "make me laugh", "something funny"], "answer": "Why did the bathtub go to school? To get a little more polished! Want to hear another one, or shall we get back to your bathroom?", "followups": ["Another joke", "How do quotes work?"]},
-    {"id": "joke2", "patterns": ["another joke", "one more joke", "more jokes"], "answer": "What did the shower say to the tub? \"You're looking well rested!\" Okay, that's my last one for today.", "followups": ["Walk-in tub or shower?", "Talk to a person"]},
-    {"id": "how-are-you", "patterns": ["how are you", "how are you doing", "hows it going", "how is your day"], "answer": "I'm doing well, thank you for asking! How can I help you today?", "followups": ["How do quotes work?", "Do you install near me?"]},
-    {"id": "bot-or-human", "patterns": ["are you a bot", "are you a person", "are you real", "am i talking to a bot", "is this a bot", "are you human"], "answer": "I'm an automated helper, not a person. I can answer common questions. For a real person, call {phone}.", "followups": ["Request a call back", "How do quotes work?"]},
-    {"id": "human-handoff", "patterns": ["talk to a person", "speak to someone", "talk to person", "speak with a person", "talk to a human", "customer service", "operator"], "answer": "Happy to connect you. Call {phone} to talk with a real person, or tap \"Request a call back\" and we'll call you.", "followups": ["Request a call back"], "action": ""},
-    {"id": "callback", "patterns": ["callback", "request a call back", "can someone call me", "please call me", "have someone call me", "contact me"], "answer": "Sure. Fill in the short form below and we'll call you back. Or call us any time at {phone}.", "followups": [], "action": "callback"},
-    {"id": "contact", "patterns": ["contact", "call", "how do i reach you", "what is your number", "email address", "how to contact"], "answer": "You can call {phone} (1-888-779-BATH) or email <a href=\"mailto:sales@agingsafelybaths.com\">sales@agingsafelybaths.com</a>. You can also {quote}.", "followups": ["Request a call back", "How do quotes work?"]},
-    {"id": "who-we-are", "patterns": ["who are you", "who is this company", "about you", "tell me about your company", "who am i dealing with", "what company is this"], "answer": "We're Aging Safely Baths, based in Denver, Colorado. Since 2012 we've helped families choose and install walk-in tubs and roll-in showers. Learn more at <a href=\"https://www.agingsafelybaths.com/\">agingsafelybaths.com</a>.", "followups": ["Are you BBB accredited?", "Where do you work?", "What brands do you carry?"]},
-    {"id": "how-long-in-business", "patterns": ["how long in business", "since when", "when did you start", "how old is your company", "years in business", "experience"], "answer": "We've been in business since 2012, helping families across the country with walk-in tubs and accessible showers.", "followups": ["Are you BBB accredited?", "What brands do you carry?"]},
-    {"id": "bbb", "patterns": ["bbb", "better business bureau", "are you accredited", "reputation", "trustworthy", "legit", "reviews"], "answer": "We've been BBB accredited with an A+ rating since 2012. You're welcome to look us up on the BBB website.", "followups": ["How do quotes work?", "Who installs it?"]},
-    {"id": "service-area", "patterns": ["state", "do you install near me", "do you come to my state", "where do you work", "what areas do you cover", "do you serve my town", "zip code"], "answer": "We serve all 50 US states, with installation by factory-certified installers. In Canada we offer supply-only. Share your ZIP with us at {phone} or {quote}.", "followups": ["Who installs it?", "Do you ship to Canada?", "How do quotes work?"]},
-    {"id": "canada", "patterns": ["canada", "do you ship to canada", "ontario", "british columbia", "alberta", "quebec", "toronto", "vancouver"], "answer": "Yes. For Canada we offer supply-only, which means we ship the product and you use a local installer you trust. Call {phone} to talk it through.", "followups": ["What is supply-only?", "How do quotes work?"]},
-    {"id": "brands", "patterns": ["brand", "what brands do you carry", "which brands", "who makes your tubs", "hydro dimensions", "ellas bubbles", "meditub", "anzzi", "rane"], "answer": "We carry Hydro Dimensions (our preferred walk-in tubs), Bestbath (our preferred showers), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane by Bestbath and ANZZI.", "followups": ["Warranty?", "Made in USA?", "Walk-in tub or shower?"]},
-    {"id": "usa-made", "patterns": ["usamade", "are they made in the usa", "domestic", "american"], "answer": "Bestbath is the only fully USA-made line we carry. Other makers build in different places, and we're happy to go over the details with you.", "followups": ["What brands do you carry?", "Warranty?"]},
-    {"id": "bestbath", "patterns": ["bestbath", "best bath", "bestbath shower"], "answer": "Bestbath is our preferred shower line and the only fully USA-made line we carry. They offer curbed and barrier-free showers in many sizes. Call {phone} to see what fits your space.", "followups": ["Roll-in shower questions", "How do quotes work?"]},
-    {"id": "warranty", "patterns": ["warranty", "what is the warranty", "how long is the warranty", "lifetime warranty", "coverage on the tub"], "answer": "Hydro Dimensions tubs come with a lifetime warranty on the tub itself. Other brands follow their own maker's warranty terms. We'll walk you through the exact terms for the model you pick.", "followups": ["What brands do you carry?", "Who installs it?"]},
-    {"id": "pricing", "patterns": ["price", "what does it cost", "price of walkin tub", "price of shower", "price range", "ballpark", "average price"], "answer": "We don't publish installed prices because every bathroom is different (size, plumbing, walls and the model you choose all matter). Call {phone} or {quote} for a free quote made for your home.", "followups": ["How do quotes work?", "Ways to pay for it", "Does Medicare help?"], "priority": 1},
-    {"id": "quote-process", "patterns": ["quote", "how do quotes work", "how do i get a quote", "free quote", "get started", "next step"], "answer": "You choose how: call {phone}, fill out our quote form, or send photos of your bathroom for a virtual quote. Whatever is easiest for you.", "followups": ["Send photos?", "Request a call back", "What happens after I order?"]},
-    {"id": "photos", "patterns": ["photo", "send photos", "can i send pictures", "virtual quote", "quote from photos", "video call"], "answer": "Yes. Many families send a few photos of the bathroom (the tub or shower area, the doorway and the floor) for a virtual quote. Call {phone} and we'll tell you the best way to send them.", "followups": ["How do I measure?", "Request a call back"]},
-    {"id": "site-visit", "patterns": ["do you come out", "in home visit", "home visit", "will someone measure", "come to my house", "site visit", "inspection", "technician visit"], "answer": "Yes. Once you've chosen your tub or shower and your order is set, a factory-certified technician does a full site visit to check your space before installation.", "followups": ["Who installs it?", "How long does install take?"]},
-    {"id": "after-order", "patterns": ["what happens after i order", "after i order", "the process", "steps", "how does it work", "order process"], "answer": "It goes like this: get your free quote, choose your tub or shower, then a factory-certified technician does a full site visit. After that, your install date is set. Call {phone} with any questions along the way.", "followups": ["How long does install take?", "Lead time?"]},
-    {"id": "installers", "patterns": ["who installs it", "install", "who does the installation", "do you install", "are installers certified", "licensed", "contractor"], "answer": "Installation is done by factory-certified installers. Many installs can be done in one day, depending on the bathroom.", "followups": ["How long does install take?", "Do you install near me?"]},
-    {"id": "install-time", "patterns": ["how long does install take", "one day install", "long install", "how many days", "same day"], "answer": "Many installs can be finished in one day. Some bathrooms need more time for plumbing, walls or electrical work, and we'll tell you up front.", "followups": ["Lead time?", "Water heater?"]},
-    {"id": "lead-time", "patterns": ["lead time", "long", "how soon can you install", "when can you install", "how fast", "how long to get it"], "answer": "It's typically a few weeks from order to install, but it changes with the model and season. Call {phone} for current timing.", "followups": ["How do quotes work?", "Request a call back"]},
-    {"id": "supply-only", "patterns": ["supply only", "what is supply only", "just buy the tub", "i have my own installer", "ship it to me", "diy", "install it myself", "my contractor will install"], "answer": "Supply-only means we ship the tub or shower and your own installer puts it in. It's available across the US and is how we serve Canada. Call {phone} to talk it over.", "followups": ["Do you ship to Canada?", "How do I measure?"]},
-    {"id": "walkin-vs-shower", "patterns": ["walkin tub or shower", "walkin tub vs shower", "tub or shower", "which is better tub or shower", "difference between walkin tub and rollin shower", "should i get a tub or shower"], "answer": "A walk-in tub has a door and a seat so you can sit and soak. A roll-in (curbless) shower has little or no step, which can work well for wheelchairs and walkers. The best pick depends on the person's needs, so it helps to ask their doctor or an occupational therapist, then call {phone}.", "followups": ["Walk-in tub questions", "Roll-in shower questions"]},
-    {"id": "walkin-tub", "patterns": ["walkin tub", "walkin tub questions", "what is a walkin tub", "tell me about walkin tubs"], "answer": "A walk-in tub has a watertight door, a lower step-in and a built-in seat. It's designed to help reduce fall risk and may make bathing easier and more comfortable.", "followups": ["Door types?", "Fill and drain wait?", "Water heater?"]},
-    {"id": "rollin-shower", "patterns": ["rollin shower", "rollin shower questions", "wheelchair shower", "walkin shower", "accessible shower", "shower for wheelchair"], "answer": "A roll-in or barrier-free shower has a very low or no threshold, so a wheelchair or shower chair can roll right in. Fewer high steps may make bathing easier for the user and the caregiver.", "followups": ["Walk-in tub or shower?", "Caregiver tips?"]},
-    {"id": "tub-to-shower", "patterns": ["replace tub with shower", "tub to shower conversion", "convert tub to shower", "take out my tub"], "answer": "Yes, we can replace an existing tub with an accessible shower. A quick call to {phone} or a few photos helps us see what your space allows.", "followups": ["Send photos?", "Roll-in shower questions"]},
-    {"id": "door-types", "patterns": ["door", "door types", "inward or outward door", "outswing door", "inswing door", "which door is better", "door leak"], "answer": "Walk-in tubs come with inward-swing or outward-swing doors. Outward-swing doors can be easier to get past for some people, and inward-swing doors fit tighter spaces. The doors seal when closed. We'll help you pick the right side and swing.", "followups": ["How do I measure?", "Fill and drain wait?"]},
-    {"id": "fill-drain", "patterns": ["fill and drain wait", "fill", "drain", "how long to fill", "how long to drain", "do i sit while it drains", "cold while draining"], "answer": "With a walk-in tub you step in, close the door and sit while it fills, then wait while it drains before opening the door. Fill and drain times depend on the model and your plumbing. Fast-drain options can shorten the wait, and we'll go over them with you.", "followups": ["Water heater?", "Door types?"]},
-    {"id": "water-heater", "patterns": ["heater", "water heater", "do i need a bigger water heater", "enough hot water", "gallons of hot water"], "answer": "Bigger tubs need more hot water. Your current water heater may be fine, or it may need a boost. We'll look at your tub size and water heater and help you size it right.", "followups": ["Fill and drain wait?", "How do quotes work?"]},
-    {"id": "measure", "patterns": ["measure", "how do i measure", "will it fit", "what size do i need", "small bathroom", "doorway width", "standard size"], "answer": "Measure the width and depth of your current tub or shower space, plus the width of the bathroom door. Many walk-in tubs are made for a standard tub space. Photos help too, so call {phone} and we'll check the fit.", "followups": ["Send photos?", "Door types?"]},
-    {"id": "hydrotherapy", "patterns": ["jetted", "hydrotherapy", "air jets", "massage", "will it help my arthritis", "does it help pain", "therapy tub", "health benefits"], "answer": "Warm water and jets may help some people relax. We can't promise health results, so please ask your doctor what's right for you.", "followups": ["Water heater?", "Walk-in tub questions"]},
-    {"id": "medicare", "patterns": ["medicare", "does medicare cover walkin tubs", "does medicare pay for walkin tubs", "medicare walkin tub", "does medicare pay", "medicare help", "medicare advantage"], "answer": "Original Medicare does not cover walk-in tubs as durable medical equipment. Some Medicare Advantage plans and state Medicaid waivers may help, so check with your plan. <a href=\"https://www.ncoa.org/article/does-medicare-cover-walk-in-tubs/\">NCOA explains the options</a>.", "followups": ["VA help for veterans?", "Tax deduction?", "Ways to pay for it"]},
-    {"id": "medicaid", "patterns": ["medicaid", "medicaid waiver", "state help", "state program", "grant", "grants", "financial help", "assistance"], "answer": "Some state Medicaid waiver programs may help with home changes. Your local Area Agency on Aging can tell you what's offered where you live. Find yours through the <a href=\"https://eldercare.acl.gov/\">Eldercare Locator</a>.", "followups": ["Does Medicare help?", "VA help for veterans?"]},
-    {"id": "va-hisa", "patterns": ["va", "va help for veterans", "va grant", "home improvements and structural alterations", "va benefits"], "answer": "The VA HISA grant can help eligible veterans with home changes: up to $6,800 lifetime for service-connected needs, or up to $2,000 for others. It needs a VA prescription and does not cover spa or jetted tubs. See the <a href=\"https://www.prosthetics.va.gov/psas/HISA2.asp\">VA HISA page</a>.", "followups": ["Does Medicare help?", "Tax deduction?"]},
-    {"id": "tax", "patterns": ["tax", "is it tax deductible", "medical expense deduction", "write off", "publication 502"], "answer": "IRS Publication 502 says some home changes made for medical care may count as medical expenses. Rules and limits apply, and this isn't tax advice, so check with a tax pro. See <a href=\"https://www.irs.gov/publications/p502\">IRS Pub 502</a>.", "followups": ["Does Medicare help?", "Ways to pay for it"]},
-    {"id": "paying", "patterns": ["ways to pay for it", "financing", "payment plan", "monthly payments", "how do i pay", "pay for it", "hsa", "fsa"], "answer": "Families often look at savings, HSA or FSA funds, some Medicare Advantage plans, Medicaid waivers, VA grants and tax rules. Call {phone} with any questions.", "followups": ["Does Medicare help?", "VA help for veterans?", "Tax deduction?"]},
-    {"id": "insurance", "patterns": ["insurance", "will insurance pay", "does insurance cover it", "long term care insurance"], "answer": "Coverage varies a lot by plan. Some long-term care or Medicare Advantage plans may help, so call your plan and ask about home safety or accessibility benefits.", "followups": ["Does Medicare help?", "Ways to pay for it"]},
-    {"id": "is-it-safe", "patterns": ["safe", "is it safe", "will it stop falls", "will it prevent falls", "is a walkin tub safe", "can i still fall"], "answer": "No bathroom can be made perfectly safe. Walk-in tubs and low-threshold showers are designed to help reduce fall risk with a lower step-in, seating and grab bars. Talk with your doctor or an occupational therapist about your needs.", "followups": ["Fall facts", "Walk-in tub or shower?"]},
-    {"id": "falls", "patterns": ["fall", "fall facts", "fall statistics", "how common are falls", "fall risk", "fall prevention", "fall in the bathroom"], "answer": "Falls are a big concern for many older adults. The CDC has free, trusted fall prevention tools at <a href=\"https://www.cdc.gov/steadi/\">CDC STEADI</a> and <a href=\"https://www.cdc.gov/falls/\">CDC Older Adult Falls</a>. A talk with your doctor is a great first step.", "followups": ["Is it safe?", "Walk-in tub or shower?"]},
-    {"id": "grab-bars", "patterns": ["grabbar", "handrails", "accessories", "shower seat", "handheld shower", "bench"], "answer": "Grab bars, seats and handheld shower heads can be added to many tubs and showers. We'll help you pick the right spots and parts for the person using them.", "followups": ["Roll-in shower questions", "How do quotes work?"]},
-    {"id": "caregiver", "patterns": ["caregiver", "parent", "buying for my parent", "helping my parent bathe", "caregiver tips", "for my elderly parent"], "answer": "Planning for a parent? Think about how your parent moves today and how that may change, and whether a caregiver will help with bathing. We're happy to talk it through with you both at {phone}.", "followups": ["Walk-in tub or shower?", "Request a call back"]},
-    {"id": "wheelchair", "patterns": ["wheelchair", "walker", "transfer", "cannot step", "limited mobility", "disability"], "answer": "If stepping over anything is hard, a roll-in or barrier-free shower is often worth a look. Some people transfer to a walk-in tub seat. An occupational therapist can help you choose, and we can help with sizes and layout.", "followups": ["Roll-in shower questions", "Caregiver tips?"]},
-    {"id": "two-people", "patterns": ["two people", "couple", "share the bathroom", "rest of family use", "other people use it", "resale value"], "answer": "If others share the bathroom, think about who bathes and who showers. Some walk-in tubs have a handheld shower too. We'll help you find a setup that works for everyone at home.", "followups": ["Walk-in tub or shower?", "How do quotes work?"]},
-    {"id": "rental-condo", "patterns": ["rent", "renter", "apartment", "condo", "hoa", "landlord"], "answer": "If you rent or live in a condo, check with your landlord or HOA before any changes. HUD has information on reasonable modifications for people with disabilities at <a href=\"https://www.hud.gov/program_offices/fair_housing_equal_opp/reasonable_accommodations_and_modifications\">HUD.gov</a>.", "followups": ["Supply-only?", "How do quotes work?"]},
-    {"id": "second-floor", "patterns": ["second floor", "upstairs", "floor weight", "joists", "will the floor hold it", "weight of water"], "answer": "A filled tub is heavy, so the floor matters, especially upstairs. That's one of the things checked during the technician's site visit before install.", "followups": ["What happens after I order?", "Water heater?"]},
-    {"id": "cleaning", "patterns": ["cleaning", "how do i clean it", "maintenance", "upkeep", "care for the tub"], "answer": "Most tubs and showers clean up with mild, non-abrasive cleaners. Each maker has care tips for its finish, and we'll share them for the model you choose.", "followups": ["Warranty?", "What brands do you carry?"]},
-    {"id": "accessibility-help", "patterns": ["accessible", "screen reader", "hard to read", "bigger text", "website accessibility", "i cannot see the screen"], "answer": "Use the Accessibility options button at the bottom left of the page for bigger text, high contrast and read aloud. You can also read our {access}, or call {phone} and we'll help you directly.", "followups": ["Talk to a person"]},
-    {"id": "privacy", "patterns": ["privacy", "do you sell my information", "what do you do with my info", "personal data", "spam"], "answer": "We use your details only to answer your request. Forms go through our own secure lead system, which stores the request and emails our team. See the privacy page on this site for more.", "followups": ["Request a call back"]},
-    {"id": "showroom", "patterns": ["showroom", "can i see one", "visit your store", "see it in person", "store"], "answer": "Call {phone} and we'll help you see options and photos, and talk through which models fit your needs.", "followups": ["What brands do you carry?", "Send photos?"]},
-    {"id": "commercial", "patterns": ["commercial", "assisted living", "facility", "nursing home", "hotel", "senior community", "bulk order"], "answer": "Call {phone} to talk about your project and we'll see how we can help.", "followups": ["Request a call back", "What brands do you carry?"]}
-  ]
+ "version": "1.0",
+ "updated": "2026-11-30",
+ "intents": [
+  {
+   "id": "cyber-week-offer",
+   "patterns": [
+    "cyber monday",
+    "cyber week",
+    "black friday",
+    "promo",
+    "promo code",
+    "promotion",
+    "discount",
+    "deal",
+    "sale",
+    "coupon",
+    "special offer",
+    "any offers",
+    "senior discount",
+    "veteran discount"
+   ],
+   "answer": "Yes. For Cyber Week, November 30 through Sunday, December 6, 2026, full installations get an extra $500 off, on top of $2,000 off an installed walk-in tub or roll-in shower with code SENIOR. Veterans save $250 more. After that date, please call {phone} for current offers.",
+   "followups": [
+    "How do quotes work?",
+    "Do you install near me?"
+   ]
+  },
+  {
+   "id": "greeting",
+   "patterns": [
+    "hi",
+    "hello there",
+    "good morning",
+    "good afternoon",
+    "good evening"
+   ],
+   "answer": "Hi there! I can help with questions about walk-in tubs, roll-in showers, quotes and installation. What's on your mind?",
+   "followups": [
+    "How do quotes work?",
+    "Walk-in tub or shower?",
+    "Does Medicare help?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "thanks",
+   "patterns": [
+    "thanks",
+    "thanks a lot",
+    "appreciate it",
+    "that helps",
+    "great thanks"
+   ],
+   "answer": "You're very welcome. If anything else comes up, I'm right here, or you can call {phone}.",
+   "followups": [
+    "How do quotes work?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "goodbye",
+   "patterns": [
+    "bye",
+    "goodbye",
+    "see you",
+    "that is all",
+    "no more questions",
+    "done"
+   ],
+   "answer": "Take care! When you're ready, a real person is at {phone}.",
+   "followups": []
+  },
+  {
+   "id": "joke",
+   "patterns": [
+    "joke",
+    "tell me a joke",
+    "make me laugh",
+    "something funny"
+   ],
+   "answer": "Why did the bathtub go to school? To get a little more polished! Want to hear another one, or shall we get back to your bathroom?",
+   "followups": [
+    "Another joke",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "joke2",
+   "patterns": [
+    "another joke",
+    "one more joke",
+    "more jokes"
+   ],
+   "answer": "What did the shower say to the tub? \"You're looking well rested!\" Okay, that's my last one for today.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "how-are-you",
+   "patterns": [
+    "how are you",
+    "how are you doing",
+    "hows it going",
+    "how is your day"
+   ],
+   "answer": "I'm doing well, thank you for asking! How can I help you today?",
+   "followups": [
+    "How do quotes work?",
+    "Do you install near me?"
+   ]
+  },
+  {
+   "id": "bot-or-human",
+   "patterns": [
+    "are you a bot",
+    "are you a person",
+    "are you real",
+    "am i talking to a bot",
+    "is this a bot",
+    "are you human"
+   ],
+   "answer": "I'm an automated helper, not a person. I can answer common questions. For a real person, call {phone}.",
+   "followups": [
+    "Request a call back",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "human-handoff",
+   "patterns": [
+    "talk to a person",
+    "speak to someone",
+    "talk to person",
+    "speak with a person",
+    "talk to a human",
+    "customer service",
+    "operator"
+   ],
+   "answer": "Happy to connect you. Call {phone} to talk with a real person, or tap \"Request a call back\" and we'll call you.",
+   "followups": [
+    "Request a call back"
+   ],
+   "action": ""
+  },
+  {
+   "id": "callback",
+   "patterns": [
+    "callback",
+    "request a call back",
+    "can someone call me",
+    "please call me",
+    "have someone call me",
+    "contact me"
+   ],
+   "answer": "Sure. Fill in the short form below and we'll call you back. Or call us any time at {phone}.",
+   "followups": [],
+   "action": "callback"
+  },
+  {
+   "id": "contact",
+   "patterns": [
+    "contact",
+    "call",
+    "how do i reach you",
+    "what is your number",
+    "email address",
+    "how to contact"
+   ],
+   "answer": "You can call {phone} (1-888-779-BATH) or email <a href=\"mailto:sales@agingsafelybaths.com\">sales@agingsafelybaths.com</a>. You can also {quote}.",
+   "followups": [
+    "Request a call back",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "who-we-are",
+   "patterns": [
+    "who are you",
+    "who is this company",
+    "about you",
+    "tell me about your company",
+    "who am i dealing with",
+    "what company is this"
+   ],
+   "answer": "We're Aging Safely Baths, based in Denver, Colorado. Since 2012 we've helped families choose and install walk-in tubs and roll-in showers. Learn more at <a href=\"https://www.agingsafelybaths.com/\">agingsafelybaths.com</a>.",
+   "followups": [
+    "Are you BBB accredited?",
+    "Where do you work?",
+    "What brands do you carry?"
+   ]
+  },
+  {
+   "id": "how-long-in-business",
+   "patterns": [
+    "how long in business",
+    "since when",
+    "when did you start",
+    "how old is your company",
+    "years in business",
+    "experience"
+   ],
+   "answer": "We've been in business since 2012, helping families across the country with walk-in tubs and accessible showers.",
+   "followups": [
+    "Are you BBB accredited?",
+    "What brands do you carry?"
+   ]
+  },
+  {
+   "id": "bbb",
+   "patterns": [
+    "bbb",
+    "better business bureau",
+    "are you accredited",
+    "reputation",
+    "trustworthy",
+    "legit",
+    "reviews"
+   ],
+   "answer": "We've been BBB accredited with an A+ rating since 2012. You're welcome to look us up on the BBB website.",
+   "followups": [
+    "How do quotes work?",
+    "Who installs it?"
+   ]
+  },
+  {
+   "id": "service-area",
+   "patterns": [
+    "state",
+    "do you install near me",
+    "do you come to my state",
+    "where do you work",
+    "what areas do you cover",
+    "do you serve my town",
+    "zip code"
+   ],
+   "answer": "We serve all 50 US states, with installation by factory-certified installers. In Canada we offer supply-only. Share your ZIP with us at {phone} or {quote}.",
+   "followups": [
+    "Who installs it?",
+    "Do you ship to Canada?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "canada",
+   "patterns": [
+    "canada",
+    "do you ship to canada",
+    "ontario",
+    "british columbia",
+    "alberta",
+    "quebec",
+    "toronto",
+    "vancouver"
+   ],
+   "answer": "Yes. For Canada we offer supply-only, which means we ship the product and you use a local installer you trust. Call {phone} to talk it through.",
+   "followups": [
+    "What is supply-only?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "brands",
+   "patterns": [
+    "brand",
+    "what brands do you carry",
+    "which brands",
+    "who makes your tubs",
+    "hydro dimensions",
+    "ellas bubbles",
+    "meditub",
+    "anzzi",
+    "rane"
+   ],
+   "answer": "We carry Hydro Dimensions (our preferred walk-in tubs), Bestbath (our preferred showers), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane by Bestbath and ANZZI.",
+   "followups": [
+    "Warranty?",
+    "Made in USA?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "usa-made",
+   "patterns": [
+    "usamade",
+    "are they made in the usa",
+    "domestic",
+    "american"
+   ],
+   "answer": "Bestbath is the only fully USA-made line we carry. Other makers build in different places, and we're happy to go over the details with you.",
+   "followups": [
+    "What brands do you carry?",
+    "Warranty?"
+   ]
+  },
+  {
+   "id": "bestbath",
+   "patterns": [
+    "bestbath",
+    "best bath",
+    "bestbath shower"
+   ],
+   "answer": "Bestbath is our preferred shower line and the only fully USA-made line we carry. They offer curbed and barrier-free showers in many sizes. Call {phone} to see what fits your space.",
+   "followups": [
+    "Roll-in shower questions",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "warranty",
+   "patterns": [
+    "warranty",
+    "what is the warranty",
+    "how long is the warranty",
+    "lifetime warranty",
+    "coverage on the tub"
+   ],
+   "answer": "Hydro Dimensions tubs come with a lifetime warranty on the tub itself. Other brands follow their own maker's warranty terms. We'll walk you through the exact terms for the model you pick.",
+   "followups": [
+    "What brands do you carry?",
+    "Who installs it?"
+   ]
+  },
+  {
+   "id": "pricing",
+   "patterns": [
+    "price",
+    "what does it cost",
+    "price of walkin tub",
+    "price of shower",
+    "price range",
+    "ballpark",
+    "average price"
+   ],
+   "answer": "The installed price depends on your bathroom and the model you choose (size, plumbing, walls and the model you choose all matter). Call {phone} or {quote} for a free quote made for your home.",
+   "followups": [
+    "How do quotes work?",
+    "Ways to pay for it",
+    "Does Medicare help?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "quote-process",
+   "patterns": [
+    "quote",
+    "how do quotes work",
+    "how do i get a quote",
+    "free quote",
+    "get started",
+    "next step"
+   ],
+   "answer": "You choose how: call {phone}, fill out our quote form, or send photos of your bathroom for a virtual quote. Whatever is easiest for you.",
+   "followups": [
+    "Send photos?",
+    "Request a call back",
+    "What happens after I order?"
+   ]
+  },
+  {
+   "id": "photos",
+   "patterns": [
+    "photo",
+    "send photos",
+    "can i send pictures",
+    "virtual quote",
+    "quote from photos",
+    "video call"
+   ],
+   "answer": "Yes. Many families send a few photos of the bathroom (the tub or shower area, the doorway and the floor) for a virtual quote. Call {phone} and we'll tell you the best way to send them.",
+   "followups": [
+    "How do I measure?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "site-visit",
+   "patterns": [
+    "do you come out",
+    "in home visit",
+    "home visit",
+    "will someone measure",
+    "come to my house",
+    "site visit",
+    "inspection",
+    "technician visit"
+   ],
+   "answer": "Yes. Once you've chosen your tub or shower and your order is set, a factory-certified technician does a full site visit to check your space before installation.",
+   "followups": [
+    "Who installs it?",
+    "How long does install take?"
+   ]
+  },
+  {
+   "id": "after-order",
+   "patterns": [
+    "what happens after i order",
+    "after i order",
+    "the process",
+    "steps",
+    "how does it work",
+    "order process"
+   ],
+   "answer": "It goes like this: get your free quote, choose your tub or shower, then a factory-certified technician does a full site visit. After that, your install date is set. Call {phone} with any questions along the way.",
+   "followups": [
+    "How long does install take?",
+    "Lead time?"
+   ]
+  },
+  {
+   "id": "installers",
+   "patterns": [
+    "who installs it",
+    "install",
+    "who does the installation",
+    "do you install",
+    "are installers certified",
+    "licensed",
+    "contractor"
+   ],
+   "answer": "Installation is done by factory-certified installers. Many installs can be done in one day, depending on the bathroom.",
+   "followups": [
+    "How long does install take?",
+    "Do you install near me?"
+   ]
+  },
+  {
+   "id": "install-time",
+   "patterns": [
+    "how long does install take",
+    "one day install",
+    "long install",
+    "how many days",
+    "same day"
+   ],
+   "answer": "Many installs can be finished in one day. Some bathrooms need more time for plumbing, walls or electrical work, and we'll tell you up front.",
+   "followups": [
+    "Lead time?",
+    "Water heater?"
+   ]
+  },
+  {
+   "id": "lead-time",
+   "patterns": [
+    "lead time",
+    "long",
+    "how soon can you install",
+    "when can you install",
+    "how fast",
+    "how long to get it"
+   ],
+   "answer": "It's typically a few weeks from order to install, but it changes with the model and season. Call {phone} for current timing.",
+   "followups": [
+    "How do quotes work?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "supply-only",
+   "patterns": [
+    "supply only",
+    "what is supply only",
+    "just buy the tub",
+    "i have my own installer",
+    "ship it to me",
+    "diy",
+    "install it myself",
+    "my contractor will install"
+   ],
+   "answer": "Supply-only means we ship the tub or shower and your own installer puts it in. It's available across the US and is how we serve Canada. Call {phone} to talk it over.",
+   "followups": [
+    "Do you ship to Canada?",
+    "How do I measure?"
+   ]
+  },
+  {
+   "id": "walkin-vs-shower",
+   "patterns": [
+    "walkin tub or shower",
+    "walkin tub vs shower",
+    "tub or shower",
+    "which is better tub or shower",
+    "difference between walkin tub and rollin shower",
+    "should i get a tub or shower"
+   ],
+   "answer": "A walk-in tub has a door and a seat so you can sit and soak. A roll-in (curbless) shower has little or no step, which can work well for wheelchairs and walkers. The best pick depends on the person's needs, so it helps to ask their doctor or an occupational therapist, then call {phone}.",
+   "followups": [
+    "Walk-in tub questions",
+    "Roll-in shower questions"
+   ]
+  },
+  {
+   "id": "walkin-tub",
+   "patterns": [
+    "walkin tub",
+    "walkin tub questions",
+    "what is a walkin tub",
+    "tell me about walkin tubs"
+   ],
+   "answer": "A walk-in tub has a watertight door, a lower step-in and a built-in seat. It's designed to help reduce fall risk and may make bathing easier and more comfortable.",
+   "followups": [
+    "Door types?",
+    "Fill and drain wait?",
+    "Water heater?"
+   ]
+  },
+  {
+   "id": "rollin-shower",
+   "patterns": [
+    "rollin shower",
+    "rollin shower questions",
+    "wheelchair shower",
+    "walkin shower",
+    "accessible shower",
+    "shower for wheelchair"
+   ],
+   "answer": "A roll-in or barrier-free shower has a very low or no threshold, so a wheelchair or shower chair can roll right in. Fewer high steps may make bathing easier for the user and the caregiver.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Caregiver tips?"
+   ]
+  },
+  {
+   "id": "tub-to-shower",
+   "patterns": [
+    "replace tub with shower",
+    "tub to shower conversion",
+    "convert tub to shower",
+    "take out my tub"
+   ],
+   "answer": "Yes, we can replace an existing tub with an accessible shower. A quick call to {phone} or a few photos helps us see what your space allows.",
+   "followups": [
+    "Send photos?",
+    "Roll-in shower questions"
+   ]
+  },
+  {
+   "id": "door-types",
+   "patterns": [
+    "door",
+    "door types",
+    "inward or outward door",
+    "outswing door",
+    "inswing door",
+    "which door is better",
+    "door leak"
+   ],
+   "answer": "Walk-in tubs come with inward-swing or outward-swing doors. Outward-swing doors can be easier to get past for some people, and inward-swing doors fit tighter spaces. The doors seal when closed. We'll help you pick the right side and swing.",
+   "followups": [
+    "How do I measure?",
+    "Fill and drain wait?"
+   ]
+  },
+  {
+   "id": "fill-drain",
+   "patterns": [
+    "fill and drain wait",
+    "fill",
+    "drain",
+    "how long to fill",
+    "how long to drain",
+    "do i sit while it drains",
+    "cold while draining"
+   ],
+   "answer": "With a walk-in tub you step in, close the door and sit while it fills, then wait while it drains before opening the door. Fill and drain times depend on the model and your plumbing. Fast-drain options can shorten the wait, and we'll go over them with you.",
+   "followups": [
+    "Water heater?",
+    "Door types?"
+   ]
+  },
+  {
+   "id": "water-heater",
+   "patterns": [
+    "heater",
+    "water heater",
+    "do i need a bigger water heater",
+    "enough hot water",
+    "gallons of hot water"
+   ],
+   "answer": "Bigger tubs need more hot water. Your current water heater may be fine, or it may need a boost. We'll look at your tub size and water heater and help you size it right.",
+   "followups": [
+    "Fill and drain wait?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "measure",
+   "patterns": [
+    "measure",
+    "how do i measure",
+    "will it fit",
+    "what size do i need",
+    "small bathroom",
+    "doorway width",
+    "standard size"
+   ],
+   "answer": "Measure the width and depth of your current tub or shower space, plus the width of the bathroom door. Many walk-in tubs are made for a standard tub space. Photos help too, so call {phone} and we'll check the fit.",
+   "followups": [
+    "Send photos?",
+    "Door types?"
+   ]
+  },
+  {
+   "id": "hydrotherapy",
+   "patterns": [
+    "jetted",
+    "hydrotherapy",
+    "air jets",
+    "massage",
+    "will it help my arthritis",
+    "does it help pain",
+    "therapy tub",
+    "health benefits"
+   ],
+   "answer": "Warm water and jets may help some people relax. We can't promise health results, so please ask your doctor what's right for you.",
+   "followups": [
+    "Water heater?",
+    "Walk-in tub questions"
+   ]
+  },
+  {
+   "id": "medicare",
+   "patterns": [
+    "medicare",
+    "does medicare cover walkin tubs",
+    "does medicare pay for walkin tubs",
+    "medicare walkin tub",
+    "does medicare pay",
+    "medicare help",
+    "medicare advantage"
+   ],
+   "answer": "Original Medicare does not cover walk-in tubs as durable medical equipment. Some Medicare Advantage plans and state Medicaid waivers may help, so check with your plan. <a href=\"https://www.ncoa.org/article/does-medicare-cover-walk-in-tubs/\">NCOA explains the options</a>.",
+   "followups": [
+    "VA help for veterans?",
+    "Tax deduction?",
+    "Ways to pay for it"
+   ]
+  },
+  {
+   "id": "medicaid",
+   "patterns": [
+    "medicaid",
+    "medicaid waiver",
+    "state help",
+    "state program",
+    "grant",
+    "grants",
+    "financial help",
+    "assistance"
+   ],
+   "answer": "Some state Medicaid waiver programs may help with home changes. Your local Area Agency on Aging can tell you what's offered where you live. Find yours through the <a href=\"https://eldercare.acl.gov/\">Eldercare Locator</a>.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "va-hisa",
+   "patterns": [
+    "va",
+    "va help for veterans",
+    "va grant",
+    "home improvements and structural alterations",
+    "va benefits"
+   ],
+   "answer": "The VA HISA grant can help eligible veterans with home changes: up to $6,800 lifetime for service-connected needs, or up to $2,000 for others. It needs a VA prescription and does not cover spa or jetted tubs. See the <a href=\"https://www.prosthetics.va.gov/psas/HISA2.asp\">VA HISA page</a>.",
+   "followups": [
+    "Does Medicare help?",
+    "Tax deduction?"
+   ]
+  },
+  {
+   "id": "tax",
+   "patterns": [
+    "tax",
+    "is it tax deductible",
+    "medical expense deduction",
+    "write off",
+    "publication 502"
+   ],
+   "answer": "IRS Publication 502 says some home changes made for medical care may count as medical expenses. Rules and limits apply, and this isn't tax advice, so check with a tax pro. See <a href=\"https://www.irs.gov/publications/p502\">IRS Pub 502</a>.",
+   "followups": [
+    "Does Medicare help?",
+    "Ways to pay for it"
+   ]
+  },
+  {
+   "id": "paying",
+   "patterns": [
+    "ways to pay for it",
+    "financing",
+    "payment plan",
+    "monthly payments",
+    "how do i pay",
+    "pay for it",
+    "hsa",
+    "fsa"
+   ],
+   "answer": "Families often look at savings, HSA or FSA funds, some Medicare Advantage plans, Medicaid waivers, VA grants and tax rules. Call {phone} with any questions.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?",
+    "Tax deduction?"
+   ]
+  },
+  {
+   "id": "insurance",
+   "patterns": [
+    "insurance",
+    "will insurance pay",
+    "does insurance cover it",
+    "long term care insurance"
+   ],
+   "answer": "Coverage varies a lot by plan. Some long-term care or Medicare Advantage plans may help, so call your plan and ask about home safety or accessibility benefits.",
+   "followups": [
+    "Does Medicare help?",
+    "Ways to pay for it"
+   ]
+  },
+  {
+   "id": "is-it-safe",
+   "patterns": [
+    "safe",
+    "is it safe",
+    "will it stop falls",
+    "will it prevent falls",
+    "is a walkin tub safe",
+    "can i still fall"
+   ],
+   "answer": "No bathroom can be made perfectly safe. Walk-in tubs and low-threshold showers are designed to help reduce fall risk with a lower step-in, seating and grab bars. Talk with your doctor or an occupational therapist about your needs.",
+   "followups": [
+    "Fall facts",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "falls",
+   "patterns": [
+    "fall",
+    "fall facts",
+    "fall statistics",
+    "how common are falls",
+    "fall risk",
+    "fall prevention",
+    "fall in the bathroom"
+   ],
+   "answer": "Falls are a big concern for many older adults. The CDC has free, trusted fall prevention tools at <a href=\"https://www.cdc.gov/steadi/\">CDC STEADI</a> and <a href=\"https://www.cdc.gov/falls/\">CDC Older Adult Falls</a>. A talk with your doctor is a great first step.",
+   "followups": [
+    "Is it safe?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "grab-bars",
+   "patterns": [
+    "grabbar",
+    "handrails",
+    "accessories",
+    "shower seat",
+    "handheld shower",
+    "bench"
+   ],
+   "answer": "Grab bars, seats and handheld shower heads can be added to many tubs and showers. We'll help you pick the right spots and parts for the person using them.",
+   "followups": [
+    "Roll-in shower questions",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "caregiver",
+   "patterns": [
+    "caregiver",
+    "parent",
+    "buying for my parent",
+    "helping my parent bathe",
+    "caregiver tips",
+    "for my elderly parent"
+   ],
+   "answer": "Planning for a parent? Think about how your parent moves today and how that may change, and whether a caregiver will help with bathing. We're happy to talk it through with you both at {phone}.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "wheelchair",
+   "patterns": [
+    "wheelchair",
+    "walker",
+    "transfer",
+    "cannot step",
+    "limited mobility",
+    "disability"
+   ],
+   "answer": "If stepping over anything is hard, a roll-in or barrier-free shower is often worth a look. Some people transfer to a walk-in tub seat. An occupational therapist can help you choose, and we can help with sizes and layout.",
+   "followups": [
+    "Roll-in shower questions",
+    "Caregiver tips?"
+   ]
+  },
+  {
+   "id": "two-people",
+   "patterns": [
+    "two people",
+    "couple",
+    "share the bathroom",
+    "rest of family use",
+    "other people use it",
+    "resale value"
+   ],
+   "answer": "If others share the bathroom, think about who bathes and who showers. Some walk-in tubs have a handheld shower too. We'll help you find a setup that works for everyone at home.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "rental-condo",
+   "patterns": [
+    "rent",
+    "renter",
+    "apartment",
+    "condo",
+    "hoa",
+    "landlord"
+   ],
+   "answer": "If you rent or live in a condo, check with your landlord or HOA before any changes. HUD has information on reasonable modifications for people with disabilities at <a href=\"https://www.hud.gov/program_offices/fair_housing_equal_opp/reasonable_accommodations_and_modifications\">HUD.gov</a>.",
+   "followups": [
+    "Supply-only?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "second-floor",
+   "patterns": [
+    "second floor",
+    "upstairs",
+    "floor weight",
+    "joists",
+    "will the floor hold it",
+    "weight of water"
+   ],
+   "answer": "A filled tub is heavy, so the floor matters, especially upstairs. That's one of the things checked during the technician's site visit before install.",
+   "followups": [
+    "What happens after I order?",
+    "Water heater?"
+   ]
+  },
+  {
+   "id": "cleaning",
+   "patterns": [
+    "cleaning",
+    "how do i clean it",
+    "maintenance",
+    "upkeep",
+    "care for the tub"
+   ],
+   "answer": "Most tubs and showers clean up with mild, non-abrasive cleaners. Each maker has care tips for its finish, and we'll share them for the model you choose.",
+   "followups": [
+    "Warranty?",
+    "What brands do you carry?"
+   ]
+  },
+  {
+   "id": "accessibility-help",
+   "patterns": [
+    "accessible",
+    "screen reader",
+    "hard to read",
+    "bigger text",
+    "website accessibility",
+    "i cannot see the screen"
+   ],
+   "answer": "Use the Accessibility options button at the bottom left of the page for bigger text, high contrast and read aloud. You can also read our {access}, or call {phone} and we'll help you directly.",
+   "followups": [
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "privacy",
+   "patterns": [
+    "privacy",
+    "do you sell my information",
+    "what do you do with my info",
+    "personal data",
+    "spam"
+   ],
+   "answer": "We use your details only to answer your request. Forms go through our own secure lead system, which stores the request and emails our team. See the privacy page on this site for more.",
+   "followups": [
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "showroom",
+   "patterns": [
+    "showroom",
+    "can i see one",
+    "visit your store",
+    "see it in person",
+    "store"
+   ],
+   "answer": "Call {phone} and we'll help you see options and photos, and talk through which models fit your needs.",
+   "followups": [
+    "What brands do you carry?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "commercial",
+   "patterns": [
+    "commercial",
+    "assisted living",
+    "facility",
+    "nursing home",
+    "hotel",
+    "senior community",
+    "bulk order"
+   ],
+   "answer": "Call {phone} to talk about your project and we'll see how we can help.",
+   "followups": [
+    "Request a call back",
+    "What brands do you carry?"
+   ]
+  }
+ ]
 }
