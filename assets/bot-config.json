@@ -1,0 +1,256 @@
+{
+ "character": {
+  "name": "Lottie",
+  "role": "Bathroom walkthrough helper",
+  "greeting": "Hello, I'm Lottie. I help older adults and families find the small changes that can make a bathroom easier to use. Ask me something, or pick a question below.",
+  "bubble": "Hi, I'm Lottie. Want help checking a bathroom?",
+  "colors": {
+   "skin": "#f0c8a8",
+   "hair": "#b9b2ab",
+   "outfit": "#6b2d5c",
+   "accent": "#f4b942"
+  },
+  "hairStyle": "curly",
+  "accessory": "glasses",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#help",
+ "quickReplies": [
+  "Check my bathroom",
+  "Night-time trips",
+  "Grab bars or remodel?",
+  "Cheapest fixes",
+  "Does Medicare help?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Check my bathroom",
+  "Cheapest fixes",
+  "Grab bars or remodel?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "walkthrough",
+   "patterns": [
+    "check my bathroom",
+    "bathroom fall risk assessment",
+    "bathroom safety assessment",
+    "walk through my bathroom",
+    "bathroom check tool"
+   ],
+   "answer": "Our <a href=\"/bathroom-fall-risk-walkthrough/\">bathroom fall-risk walkthrough</a> asks 20 yes-or-no questions, spot by spot, and gives you a printable list. Nothing you enter is saved or sent.",
+   "followups": [
+    "Cheapest fixes",
+    "Grab bars or remodel?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cheap-fixes",
+   "patterns": [
+    "cheapest fixes",
+    "cheap fixes",
+    "cheap bathroom fixes",
+    "free bathroom fixes",
+    "low cost bathroom changes",
+    "what can i do today"
+   ],
+   "answer": "Clear the bed-to-toilet path, remove sliding rugs, add motion night lights, add non-slip strips in the tub and set the water heater to 120°F or lower. The <a href=\"/\">20-point checklist</a> sorts every fix by cost.",
+   "followups": [
+    "Night-time trips",
+    "Check my bathroom"
+   ]
+  },
+  {
+   "id": "night",
+   "patterns": [
+    "night time trips",
+    "night bathroom trips",
+    "getting up at night to pee",
+    "night lights for getting up at night",
+    "which night light",
+    "dark hallway at night"
+   ],
+   "answer": "Light the route before you stand, keep the path clear, sit on the bed edge a moment first and wear non-skid slippers. Read <a href=\"/night-bathroom-trips/\">night-time bathroom trips</a>.",
+   "followups": [
+    "Getting up often at night?",
+    "Cheapest fixes"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "nocturia",
+   "patterns": [
+    "getting up often at night",
+    "up many times at night",
+    "urgency at night",
+    "rushing to the bathroom"
+   ],
+   "answer": "Getting up several times a night or rushing to go is worth mentioning to your doctor. The cause may be treatable, and fewer trips means fewer walks in the dark. See <a href=\"/night-bathroom-trips/\">our night-time guide</a>.",
+   "followups": [
+    "Night-time trips"
+   ]
+  },
+  {
+   "id": "dizzy",
+   "patterns": [
+    "dizzy when i stand",
+    "lightheaded when standing",
+    "feel faint when i stand",
+    "blood pressure drop standing"
+   ],
+   "answer": "The National Institute on Aging notes that getting up too quickly can drop blood pressure. Sit on the edge of the bed first, stand slowly, and tell your doctor if it keeps happening. This is not medical advice.",
+   "followups": [
+    "Night-time trips"
+   ]
+  },
+  {
+   "id": "bars-or-remodel",
+   "patterns": [
+    "grab bars or remodel",
+    "is a grab bar enough",
+    "do i need a new shower",
+    "grab bars or full update",
+    "when to replace the tub"
+   ],
+   "answer": "Bars and a bench help with balance and standing, but they do not lower a tub wall. Our guide <a href=\"/grab-bars-or-bathroom-remodel/\">grab bars now or a full bathroom update?</a> has five questions to help you decide.",
+   "followups": [
+    "How do quotes work?",
+    "Does Medicare help?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "grab-install",
+   "patterns": [
+    "how to install a grab bar",
+    "grab bar into studs",
+    "suction cup grab bar",
+    "towel bar as grab bar"
+   ],
+   "answer": "Grab bars should go into studs or solid blocking. Suction-cup bars are for light balance only, and towel bars are not built to hold body weight. See <a href=\"/grab-bars-or-bathroom-remodel/\">what a good installation looks like</a>.",
+   "followups": [
+    "Grab bars or remodel?"
+   ]
+  },
+  {
+   "id": "toilet",
+   "patterns": [
+    "hard to stand up from toilet",
+    "raised toilet seat",
+    "toilet too low",
+    "toilet grab bar"
+   ],
+   "answer": "A raised toilet seat, a toilet safety frame or a grab bar beside the toilet can help. If you push on the sink or a towel bar to stand, that spot needs a real bar.",
+   "followups": [
+    "Check my bathroom"
+   ]
+  },
+  {
+   "id": "tub-step",
+   "patterns": [
+    "cant step over the tub",
+    "tub wall too high",
+    "sit on the tub edge",
+    "tub transfer bench"
+   ],
+   "answer": "A tub transfer bench lets you sit and slide over the tub wall. If that is still hard, a low-entry or curbless shower may be the better fix. Call {phone} for a free quote.",
+   "followups": [
+    "Grab bars or remodel?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "water-temp",
+   "patterns": [
+    "water too hot",
+    "water heater temperature",
+    "scald",
+    "120 degrees"
+   ],
+   "answer": "MedlinePlus recommends setting the water heater to no more than 120°F to help prevent burns. An anti-scald shower valve adds another layer of protection.",
+   "followups": [
+    "Cheapest fixes"
+   ]
+  },
+  {
+   "id": "holiday",
+   "patterns": [
+    "holiday visit",
+    "family coming for the holidays",
+    "before the kids visit",
+    "thanksgiving bathroom"
+   ],
+   "answer": "Our <a href=\"/holiday-visit-bathroom-check/\">holiday visit bathroom check</a> is a 15-minute look at your own bathroom before family arrives, with quick fixes and tips for talking about it on your terms.",
+   "followups": [
+    "Cheapest fixes"
+   ]
+  },
+  {
+   "id": "talk-family",
+   "patterns": [
+    "talk to my kids",
+    "family worries about me",
+    "my kids want me to move",
+    "bring it up with family"
+   ],
+   "answer": "Lead with what you want to keep doing, like bathing on your own, and ask for one specific kind of help. The <a href=\"/holiday-visit-bathroom-check/\">holiday check</a> has more ideas.",
+   "followups": [
+    "Check my bathroom"
+   ]
+  },
+  {
+   "id": "alone",
+   "patterns": [
+    "i live alone",
+    "no one would hear me fall",
+    "medical alert",
+    "phone in the bathroom"
+   ],
+   "answer": "Keep a phone or alert button with you in the bathroom, agree on a daily check-in with someone, and keep the door unlocked when you bathe. See the living-alone tips in <a href=\"/night-bathroom-trips/\">night-time bathroom trips</a>.",
+   "followups": [
+    "Night-time trips"
+   ]
+  },
+  {
+   "id": "ot",
+   "patterns": [
+    "occupational therapist",
+    "home safety evaluation",
+    "who can check my home",
+    "professional assessment"
+   ],
+   "answer": "An occupational therapist can watch how you move and suggest changes. Ask your doctor for a referral. Your Area Agency on Aging may also know of home safety programs; find it at <a href=\"https://eldercare.acl.gov/\" rel=\"noopener\">eldercare.acl.gov</a>.",
+   "followups": [
+    "Check my bathroom"
+   ]
+  },
+  {
+   "id": "fall-stats",
+   "patterns": [
+    "how common are bathroom falls",
+    "bathroom fall statistics",
+    "where do falls happen in the bathroom"
+   ],
+   "answer": "A CDC study found 81.1% of nonfatal bathroom injuries were caused by falls, most in or near the tub or shower (<a href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm\" rel=\"noopener\">CDC MMWR</a>). No bathroom can be made perfectly safe, but changes can help reduce the risk.",
+   "followups": [
+    "Check my bathroom"
+   ]
+  },
+  {
+   "id": "review",
+   "patterns": [
+    "free virtual review",
+    "video call bathroom review",
+    "free safety review",
+    "someone to look at my bathroom"
+   ],
+   "answer": "Aging Safely Baths can walk through your bathroom with you by phone or video at no cost. You can {quote} or call {phone}.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  }
+ ]
+}

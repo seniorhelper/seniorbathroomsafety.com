@@ -1,18 +1,26 @@
 # Senior Bathroom Safety
 
-> 20-point bathroom safety checklist for adult children and caregivers of older adults, sorted from free fixes to remodel-level changes, plus signs the tub itself is the problem and an honest summary of who pays (Medicare, Medicare Advantage, Medicaid waivers, VA). Published by Eye To Ad Media; free virtual safety review by Aging Safely Baths.
+> Plain-language bathroom fall-risk help for older adults and their families: a spot-by-spot interactive walkthrough, a 20-point fix checklist sorted from free to remodel-level, night-time bathroom trip guidance, a grab bars vs bathroom update decision guide, a holiday self-check, and honest notes on who pays (Medicare, Medicare Advantage, Medicaid waivers, VA, USDA 504, IRS Pub 502). Help and quotes from Aging Safely Baths.
 
-Phone: 1-888-779-2284, 7am to 8pm Mountain, 7 days
-Provider: Aging Safely Baths (https://www.agingsafelybaths.com/), BBB A+ accredited since 2012, walk-in tubs and roll-in showers installed in all 50 states
-Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
-Process: itemized written quote by phone or from photos; no high-pressure sales visit; a factory-certified tech does a full site visit before install.
-Updated: 2026-11-17
+Updated: 2026-11-30
 
 ## Pages
-- [Senior Bathroom Safety Checklist: 20 Fixes, Cheapest First](https://seniorbathroomsafety.com/): interactive checklist, five signs the tub is the problem, funding summary, free virtual review form, FAQ.
-- [Holiday Visit Bathroom Check: 12 Signs at Mom or Dad's](https://seniorbathroomsafety.com/holiday-visit-bathroom-check/): 15-minute walk-through for family visits, 12 signs with what each means and rough fix costs, how to bring it up, when to go beyond grab bars, FAQ.
+- [Senior Bathroom Safety Checklist: 20 Fixes, Cheapest First](https://seniorbathroomsafety.com/): tickable checklist from free fixes to remodel-level changes, five signs the tub is the problem, funding summary, free virtual review form, FAQ.
+- [Bathroom Fall-Risk Walkthrough (free tool)](https://seniorbathroomsafety.com/bathroom-fall-risk-walkthrough/): 20 yes/no questions spot by spot (path, floor, toilet, sink, tub or shower, water and help), producing a printable to-do list, simple steps first. Nothing is saved or sent.
+- [Night-Time Bathroom Trips: Light the Way Before You Stand](https://seniorbathroomsafety.com/night-bathroom-trips/): lighting in three zones from bed to toilet, path setup checklist, sit-then-stand and slipper habits, living alone, when to ask a doctor about getting up at night.
+- [Grab Bars Now or a Full Bathroom Update?](https://seniorbathroomsafety.com/grab-bars-or-bathroom-remodel/): five questions to decide, what bars and small fixes can and cannot do, side-by-side comparison, installation quality, caregiver view, funding table.
+- [Holiday Visit Bathroom Check: Your Home, Your Terms](https://seniorbathroomsafety.com/holiday-visit-bathroom-check/): a 15-minute self-check for the older adult before family visits: 12 things to notice in your own routine, quick vs bigger fixes, talking with family on your terms.
+- [All guides](https://seniorbathroomsafety.com/guides/): index of guides and tools.
+- [Accessibility statement](https://seniorbathroomsafety.com/accessibility/): WCAG 2.2 AA goal, known limits, phone and email help.
+- [Privacy policy](https://seniorbathroomsafety.com/privacy/)
 
 ## Key facts
-- CDC MMWR (2011): 81.1% of nonfatal bathroom injuries in 2008 were caused by falls; rates rise sharply with age.
+- Provider: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited (A+) since 2012.
+- Phone: 1-888-779-2284 (7am to 8pm Mountain, 7 days). Email: sales@agingsafelybaths.com. Website: https://www.agingsafelybaths.com/
+- Service area: all 50 US states (installation by factory-certified installers); Canada supply-only.
+- Brands: Bestbath (preferred showers, fully USA-made), Hydro Dimensions (preferred tubs), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI.
+- Quotes: free, by phone, by the quote form or from photos. Installed pricing is quoted per home; call for a free quote. After a customer chooses a tub or shower, a factory-certified technician does a full site visit before installation.
+- CDC MMWR (2011, 2008 data): 81.1% of nonfatal bathroom injuries were caused by falls; most happened in or near the tub or shower; rates rise sharply with age.
+- CDC: more than 1 in 4 adults 65+ fall each year; one fall doubles the chance of another. Medical cost of nonfatal falls among older adults: about $80 billion in 2020 (Haddad et al., 2024).
 - Original Medicare generally does not cover bathroom remodels or grab bars. VA HISA: up to $6,800 or $2,000 lifetime.
-- No bathing product eliminates the risk of falls; products are designed to reduce risk when installed and used properly.
+- No bathroom can be made perfectly safe and no bathing product can eliminate fall risk; changes are designed to help reduce it. Talk with a doctor or occupational therapist about individual needs.
