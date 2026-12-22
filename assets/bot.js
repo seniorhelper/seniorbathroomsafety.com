@@ -430,7 +430,7 @@
       '<div class="f"><label for="' + id + 't">Best time to call</label><select id="' + id + 't" name="best_time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>' +
       '<div class="hp" aria-hidden="true"><label for="' + id + 'hp">Leave this empty</label><input id="' + id + 'hp" name="_honey" tabindex="-1" autocomplete="off"></div>' +
       '<div class="btns"><button type="submit">Send request</button><button type="button" class="cn">Cancel</button></div>' +
-      '<p class="s" role="status" aria-live="polite"></p><p class="fine">We use this only to call you back about your question.</p></form>';
+      '<p class="s" role="status" aria-live="polite"></p><p class="fine">By sending this, you agree we may call you back about your question. Consent is not a condition of purchase. <a href="/privacy/">Privacy policy</a>.</p></form>';
     cbEl.hidden = false;
     var f = cbEl.querySelector("form");
     cbEl.querySelector(".cn").addEventListener("click", hideCb);
