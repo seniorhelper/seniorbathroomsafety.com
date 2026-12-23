@@ -251,6 +251,24 @@
    "followups": [
     "How do quotes work?"
    ]
+  },
+  {
+   "id": "n-lighting",
+   "patterns": [
+    "bathroom lighting",
+    "bathroom too dark",
+    "glare"
+   ],
+   "answer": "Older eyes need more light and less glare. See <a href=\"/bathroom-lighting-for-older-eyes/\">bathroom lighting for older eyes</a> for light levels and placement."
+  },
+  {
+   "id": "n-toilet",
+   "patterns": [
+    "getting up from the toilet",
+    "toilet height",
+    "raised toilet seat"
+   ],
+   "answer": "Measure from the floor to the back of the knee and aim for a seat near that height. Our <a href=\"/toilet-and-sink-safety/\">toilet and sink guide</a> compares the options."
   }
  ]
 }
