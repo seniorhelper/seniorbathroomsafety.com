@@ -2,7 +2,7 @@
 
 > Plain-language bathroom fall-risk help for older adults and their families: a spot-by-spot interactive walkthrough, a 20-point fix checklist sorted from free to remodel-level, night-time bathroom trip guidance, a grab bars vs bathroom update decision guide, a holiday self-check, and honest notes on who pays (Medicare, Medicare Advantage, Medicaid waivers, VA, USDA 504, IRS Pub 502). Help and quotes from Aging Safely Baths.
 
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 ## Pages
 - [Senior Bathroom Safety Checklist: 20 Fixes, Cheapest First](https://seniorbathroomsafety.com/): tickable checklist from free fixes to remodel-level changes, five signs the tub is the problem, funding summary, free virtual review form, FAQ.
@@ -13,14 +13,18 @@ Updated: 2026-12-23
 - [All guides](https://seniorbathroomsafety.com/guides/): index of guides and tools.
 - [Bathroom Lighting for Older Eyes](https://seniorbathroomsafety.com/bathroom-lighting-for-older-eyes/): Lighting Research Center light levels (about 300 lux general, 1,000 lux task), light placement, glare, contrast, five-minute check.
 - [Toilet and Sink Safety](https://seniorbathroomsafety.com/toilet-and-sink-safety/): seat height by leg length, riser vs frame vs new toilet, grab bar spot, sink setup, helping someone stand.
+- [Grab Bar Height and Placement](https://seniorbathroomsafety.com/grab-bar-placement-height/): how to find the height for one person, a stud-spacing check and a printable tape-mark sheet. Public-building range: 33 to 36 inches; private homes need not follow it.
+- [Shower Chair or Transfer Bench?](https://seniorbathroomsafety.com/shower-chair-or-transfer-bench/): a six-question picker and setup steps.
+- [Set Up the Bathroom Before Hip or Knee Surgery](https://seniorbathroomsafety.com/bathroom-after-hip-knee-surgery/): checklist by stage and questions for the surgeon and therapist.
+- [If Someone Falls in the Bathroom](https://seniorbathroomsafety.com/fell-in-the-bathroom-plan/): when to call 911, what a helper should not do, printable fridge card.
 - [Accessibility statement](https://seniorbathroomsafety.com/accessibility/): WCAG 2.2 AA goal, known limits, phone and email help.
 - [Privacy policy](https://seniorbathroomsafety.com/privacy/)
 
 ## Key facts
-- Provider: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2011; BBB accredited (A+) since 2012.
-- Phone: 1-888-779-2284 (7am to 8pm Mountain, 7 days). Email: sales@agingsafelybaths.com. Website: https://www.agingsafelybaths.com/
+- Provider: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited, A+.
+- Phone: 1-888-779-2284 (7am to 8pm Mountain, 7 days). Website: https://www.agingsafelybaths.com/
 - Service area: all 50 US states (installation by factory-certified installers); Canada supply-only.
-- Brands: Bestbath (preferred showers, fully USA-made), Hydro Dimensions (preferred tubs), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI.
+- Brands include Bestbath showers and Crestline wall systems (made in the USA) and Ella's Bubbles walk-in tubs (authorized dealer since 2012).
 - Quotes: free, by phone, by the quote form or from photos. Installed pricing is quoted per home; call for a free quote. After a customer chooses a tub or shower, a factory-certified technician does a full site visit before installation.
 - CDC MMWR (2011, 2008 data): 81.1% of nonfatal bathroom injuries were caused by falls; most happened in or near the tub or shower; rates rise sharply with age.
 - CDC: more than 1 in 4 adults 65+ fall each year; one fall doubles the chance of another. Medical cost of nonfatal falls among older adults: about $80 billion in 2020 (Haddad et al., 2024).

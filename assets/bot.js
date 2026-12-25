@@ -404,8 +404,10 @@
   function maybeBubble() {
     if (store(P + "greeted") || store(P + "closed") || sstore(P + "hist")) { return; }
     store(P + "greeted", "1");
-    setTimeout(function () {
+    setTimeout(function greet() {
       if (!dlg || !dlg.hidden) { return; }
+      var hero = document.getElementById("hero"); /* do not cover the flashlight picture */
+      if (hero && hero.getBoundingClientRect().bottom > 160) { setTimeout(greet, 3000); return; }
       var ch = cfg.character || DEF.character;
       var txt = ch.bubble || ("Hi, I'm " + (ch.name || "here to help") + ". Questions? Ask me.");
       bubble = el("div", { "class": P + "bub " + P + "w asw-w" });

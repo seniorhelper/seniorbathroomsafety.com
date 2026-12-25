@@ -1,5 +1,5 @@
 /* Quote form: posts to the Eye To Ad lead server (saves the lead, then alerts by email).
-   Honeypot + minimum fill time stop most bots. Nothing is sent anywhere else. */
+   Only a filled honeypot is ignored; quick form fills always go through. Nothing is sent anywhere else. */
 (function () {
   "use strict";
   var LEAD = "https://clients.eyetoad.com/lead/send.php";
@@ -19,7 +19,7 @@
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
     var fd = new FormData(form);
-    if (String(fd.get("_honey") || "").trim() || Date.now() - shown < 3000) {
+    if (String(fd.get("_honey") || "").trim()) {
       window.location.href = "/thank-you/"; return;
     }
     fd.delete("_honey");
@@ -36,6 +36,7 @@
         var v = q.get(k); if (v) { fd.append("lead_" + k, v.slice(0, 120)); }
       });
     } catch (err) { /* ignore */ }
+    if (btn.disabled) { return; }
     btn.disabled = true;
     btn.textContent = "Sending…";
     function post() {

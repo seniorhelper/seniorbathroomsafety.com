@@ -12,7 +12,7 @@
   form.addEventListener('change', updateProg);
   updateProg();
 
-  function li(t) { var e = document.createElement('li'); e.textContent = t; return e; }
+  function li(t) { var e = document.createElement('li'); e.textContent = t; var s = document.createElement('span'); s.className = 'wt-sign'; s.textContent = 'Who: ______________   By: __________   Done: ▢'; e.appendChild(s); return e; }
   function group(cls, title, intro, items) {
     var d = document.createElement('div'); d.className = 'grp ' + cls;
     var h = document.createElement('h3'); h.textContent = title; d.appendChild(h);
@@ -42,11 +42,13 @@
     var n = document.createElement('p'); n.className = 'reviewed';
     n.textContent = 'This list is a starting point, not a medical or safety inspection. No bathroom can be made perfectly safe. Share it with your doctor, an occupational therapist or a family member.';
     out.appendChild(n);
+    var ot = document.createElement('div'); ot.className = 'wt-sign'; ['For an occupational therapist or doctor', 'Name: ____________________________   Date: ______________', 'Uses a cane, walker or wheelchair: ____________________________', 'Falls or near-misses in the last year, and where: ____________________________', 'Hardest moment of the bathroom day: ____________________________', 'Notes: ______________________________________________________________'].forEach(function (x, i) { var y = document.createElement(i ? 'p' : 'h3'); y.textContent = x; ot.appendChild(y); }); out.appendChild(ot);
     var pr = document.createElement('div'); pr.className = 'wt-actions';
-    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Print or save my list'; b.addEventListener('click', function () { window.print(); });
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Print the list for a helper or therapist'; b.addEventListener('click', function () { document.body.setAttribute('data-print', 'list'); window.print(); });
     pr.appendChild(b); out.appendChild(pr);
     h.focus();
   });
 
+  window.addEventListener('afterprint', function () { document.body.removeAttribute('data-print'); });
   form.addEventListener('reset', function () { setTimeout(function () { out.innerHTML = ''; updateProg(); }, 0); });
 })();

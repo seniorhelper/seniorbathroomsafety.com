@@ -145,7 +145,7 @@
         "email address",
         "how to contact"
       ],
-      "answer": "You can call {phone} (1-888-779-BATH) or email <a href=\"mailto:sales@agingsafelybaths.com\">sales@agingsafelybaths.com</a>. You can also {quote}.",
+      "answer": "You can call {phone} (1-888-779-BATH). You can also {quote}.",
       "followups": [
         "Request a call back",
         "How do quotes work?"
@@ -161,7 +161,7 @@
         "who am i dealing with",
         "what company is this"
       ],
-      "answer": "We're Aging Safely Baths, based in Denver, Colorado. Since 2011 we've helped families choose and install walk-in tubs and roll-in showers. Learn more at <a href=\"https://www.agingsafelybaths.com/\">agingsafelybaths.com</a>.",
+      "answer": "We're Aging Safely Baths, based in Denver, Colorado. Since 2012 we've helped families choose and install walk-in tubs and roll-in showers. Learn more at <a href=\"https://www.agingsafelybaths.com/\">agingsafelybaths.com</a>.",
       "followups": [
         "Are you BBB accredited?",
         "Where do you work?",
@@ -178,7 +178,7 @@
         "years in business",
         "experience"
       ],
-      "answer": "We've been in business since 2011, helping families across the country with walk-in tubs and accessible showers.",
+      "answer": "We've been in business since 2012, helping families across the country with walk-in tubs and accessible showers.",
       "followups": [
         "Are you BBB accredited?",
         "What brands do you carry?"
@@ -250,7 +250,7 @@
         "anzzi",
         "rane"
       ],
-      "answer": "We carry Hydro Dimensions (our preferred walk-in tubs), Bestbath (our preferred showers), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane by Bestbath and ANZZI.",
+      "answer": "We carry Bestbath showers and Crestline wall systems, made in the USA, and Ella's Bubbles walk-in tubs (authorized dealer since 2012). Ask us about other brands.",
       "followups": [
         "Warranty?",
         "Made in USA?",

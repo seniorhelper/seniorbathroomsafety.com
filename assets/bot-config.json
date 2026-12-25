@@ -269,6 +269,61 @@
     "raised toilet seat"
    ],
    "answer": "Measure from the floor to the back of the knee and aim for a seat near that height. Our <a href=\"/toilet-and-sink-safety/\">toilet and sink guide</a> compares the options."
+  },
+  {
+   "id": "bar-height",
+   "patterns": [
+    "how high should a grab bar be",
+    "grab bar height",
+    "where do grab bars go",
+    "grab bar placement"
+   ],
+   "answer": "Put it where that person's hand lands when they need it. Public buildings use 33 to 36 inches for most horizontal bars, but homes don't have to. Our <a href=\"/grab-bar-placement-height/\">grab bar height guide</a> makes a printable tape sheet.",
+   "followups": [
+    "Talk to a person"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "chair-bench",
+   "patterns": [
+    "shower chair or transfer bench",
+    "transfer bench",
+    "shower chair"
+   ],
+   "answer": "If stepping over the tub wall is the hard part, look at a transfer bench. If standing is the hard part, a shower chair. <a href=\"/shower-chair-or-transfer-bench/\">Answer six quick questions</a> and see which fits.",
+   "followups": [
+    "Talk to a person"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "surgery",
+   "patterns": [
+    "hip replacement bathroom",
+    "knee surgery bathroom",
+    "after surgery bathroom"
+   ],
+   "answer": "Your surgeon's and therapist's instructions come first. Our <a href=\"/bathroom-after-hip-knee-surgery/\">before-surgery checklist</a> covers what to set up and what to ask them.",
+   "followups": [
+    "Talk to a person"
+   ],
+   "priority": 2
+  },
+  {
+   "id": "fell",
+   "patterns": [
+    "someone fell",
+    "fell in the bathroom",
+    "mom fell",
+    "dad fell",
+    "i fell"
+   ],
+   "answer": "If they hit their head, take a blood thinner, are confused, have severe pain or cannot get up, call 911 now. When it's calm, read <a href=\"/fell-in-the-bathroom-plan/\">our fall plan</a>.",
+   "followups": [
+    "Talk to a person"
+   ],
+   "priority": 2
   }
  ]
 }
